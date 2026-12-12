@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # TreeJS
 
 > **Live demo:** [https://treejs-demo-ershubhamkrsahu.vercel.app](https://treejs-demo-ershubhamkrsahu.vercel.app)
@@ -6,7 +8,7 @@
 TreeJS is a simple JavaScript library, to display a TreeView like in the windows filebrowser.
 It implements partially the Java Swing TreeModel etc.
 
-**Demo:** https://ershubhamkrsahu.github.io/treejs/demo/
+**Demo:** https://treejs-demo-ershubhamkrsahu.vercel.app
 
 ## Navigation
 
