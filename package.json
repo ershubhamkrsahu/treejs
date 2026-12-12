@@ -1,7 +1,11 @@
 {
   "name": "treejs",
   "description": "A simple JavaScript library, to display a TreeView like in the windows filebrowser",
-  "author": "Matthias Thalmann",
+  "author": {
+    "name": "ershubhamkrsahu",
+    "email": "er.shubhamkrsahu@gmail.com",
+    "url": "https://github.com/ershubhamkrsahu"
+  },
   "license": "MIT",
   "scripts": {
     "prepare": "husky",
